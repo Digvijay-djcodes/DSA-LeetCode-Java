@@ -9,7 +9,7 @@ class Solution {
             int w=minending*nums[i];
             maxending=Math.max(u,Math.max(v,w));
             minending=Math.min(u,Math.min(v,w));
-            result=Math.max(result,Math.max(maxending,minending));
+            result=Math.max(result,(maxending));
         }
         return result;
         
